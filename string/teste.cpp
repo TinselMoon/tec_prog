@@ -3,7 +3,7 @@
 using namespace std;
 
 int main(void){
-    String s1 = "testando essa bosta";
+    String s1 = "testando isso aqui";
     cout << s1.getString() << endl;
     s1 = "mudando um pouco a frase agora";
     String s2 = s1;
