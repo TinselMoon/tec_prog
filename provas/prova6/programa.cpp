@@ -92,12 +92,12 @@ public:
         saudavel = false;
     }
     void envelhecer() {
-    if (getXY()) {
-        Sapiens::envelhecer();
-    } else {
-        Neandertal::envelhecer();
+        if (getXY()) {
+            Sapiens::envelhecer();
+        } else {
+            Neandertal::envelhecer();
+        }
     }
-}
 };
 
 Hibrido* Neandertal::misegenar(Sapiens &pSap){
